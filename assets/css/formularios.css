@@ -1,0 +1,95 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #f0f0f0;
+}
+.login-container {
+    width: 320px;
+    margin: 100px auto;
+    background: #26292a;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+h2 {
+    text-align: center;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+}
+form { margin-top: 10px; }
+label {
+    color: #b5acac;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #1a1c1d;
+    color: #ddd;
+}
+input:focus {
+    border-color: red;
+    outline: none;
+}
+.inisec {
+    width: 100%;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.inisec:hover {
+    background-color: #b30000;
+}
+.reg, .volv {
+    text-decoration: none;
+    color: #aaaebc;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+.reg:hover, .volv:hover { color: red; }
+a:visited {
+    color: #aaaebc;
+    text-decoration: none;
+}
+.password-container { position: relative; }
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #666;
+}
+.toggle-password:hover { color: red; }
+.alert-case {
+    background-color: rgba(255, 0, 0, 0.1);
+    color: red;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid red;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    width: 90%;
+    margin: 15px auto;
+    text-align: center;
+    font-weight: bold;
+}

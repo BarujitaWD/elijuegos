@@ -1,0 +1,64 @@
+/* ------------------- Slider ------------------- */
+.slider-frame1 {
+  border-radius: 15px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto 20px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.slider-frame1 ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  animation: slideShow 18s infinite ease-in-out;
+  width: 300%; /* Para 3 imágenes al 100% cada una */
+}
+.slider-frame1 li {
+  list-style: none;
+  width: 100%;
+  position: relative;
+}
+.slider-frame1 img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+  display: block;
+}
+.slider-frame1 img:hover {
+  transform: scale(1.02);
+}
+@keyframes slideShow {
+  0%, 25% { transform: translateX(0); }
+  33%, 58% { transform: translateX(-33.33%); }
+  66%, 91% { transform: translateX(-66.66%); }
+  100% { transform: translateX(0); }
+}
+.titulo-slider {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}
+/* ------------------- Alerta Roja ------------------- */
+.alert-case {
+  padding: 15px 20px;
+  margin: 20px auto;
+  max-width: 1200px;
+  border: 1px solid red;
+  border-radius: 4px;
+  background-color: rgba(255, 0, 0, 0.1);
+  color: red;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: center;
+  font-weight: bold;
+}

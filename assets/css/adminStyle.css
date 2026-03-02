@@ -1,0 +1,129 @@
+ body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212; 
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #1f1f1f;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header img {
+            width: 300px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            margin-left: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .header img:hover {
+            transform: scale(1.05);
+        }
+
+        .logout {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .logout:hover {
+            color: red;
+        }
+
+        .content {
+            background-color: #121212;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .content h2 {
+            margin-bottom: 50px;
+            font-size: 28px;
+            color: #ffffff;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 800px;
+            margin: 0 auto 10px auto;
+        }
+
+        .option {
+            padding: 30px;
+            border: 2px solid black;
+            background-color: #1f1f1f;
+            font-size: 22px;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        .option:hover {
+            background-color: red;
+        }
+
+        .content {
+            background-color: #121212;
+            padding: 40px;
+            text-align: center;
+        }
+        .content h2 {
+            margin-bottom: 50px;
+            font-size: 28px;
+            color: #ffffff;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            color: #f0f0f0;
+        }
+        table, th, td {
+            border: 1px solid #444;
+        }
+        th, td {
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #1f1f1f;
+        }
+        .btn {
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            margin-right: 10px;
+            display: inline-block;
+            cursor: pointer;
+            user-select: none;
+        }
+        .btn:not(:last-child) {
+            margin-right: 10px;
+        }
+        .btn-edit {
+            background-color: #4CAF50;
+        }
+        .btn-delete {
+            background-color: #f44336;
+        }
+        .btn-approve {
+            background-color: #2196F3;
+        }
+        img.post-img {
+            max-width: 100px;
+            border-radius: 8px;
+        }
